@@ -1,0 +1,41 @@
+services:
+  # ---------------------------------------------------------------------------
+  # 1. Backend Web Service (Node.js / Express / Prisma / PostgreSQL)
+  # ---------------------------------------------------------------------------
+  - type: web
+    name: hasad-backend
+    runtime: node
+    plan: free
+    region: frankfurt
+    rootDir: hasad-backend
+    buildCommand: npm install && npm run build
+    startCommand: npm run start:migrate
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: JWT_EXPIRES_IN
+        value: 7d
+
+  # ---------------------------------------------------------------------------
+  # 2. Frontend Static Site (React / Vite / Tailwind CSS)
+  # ---------------------------------------------------------------------------
+  - type: web
+    name: hasad-frontend
+    runtime: static
+    plan: free
+    region: frankfurt
+    rootDir: hasad-frontend
+    buildCommand: npm install && npm run build
+    staticPublishPath: ./dist
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    envVars:
+      - key: VITE_API_URL
+        sync: false

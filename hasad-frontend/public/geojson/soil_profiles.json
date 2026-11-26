@@ -1,0 +1,758 @@
+{
+  "source": {
+    "dataset": "ISRIC SoilGrids — TEXMHT_M_sl1",
+    "title": "USDA Soil Texture Class (0.00 m surface horizon)",
+    "crs": "EPSG:4326",
+    "resolutionDeg": 0.1,
+    "citationUrl": "https://doi.org/10.1371/journal.pone.0169748"
+  },
+  "overlay": {
+    "url": "geojson/soil_overlay.png",
+    "bounds": [
+      [
+        12.5,
+        32.2
+      ],
+      [
+        15.9,
+        36.7
+      ]
+    ],
+    "width": 540,
+    "height": 408
+  },
+  "legend": [
+    {
+      "value": 1,
+      "code": "Cl",
+      "nameAr": "طينية ثقيلة (بادوبة)",
+      "nameEn": "Clay",
+      "color": "#5C3D2E",
+      "traitAr": "احتفاظ عالٍ بالرطوبة، بطيئة النفاذية، تتشقق جفافاً وتحتاج تصريفاً سطحياً عند غزارة المياه."
+    },
+    {
+      "value": 4,
+      "code": "ClLo",
+      "nameAr": "طينية طميية",
+      "nameEn": "Clay Loam",
+      "color": "#A47551",
+      "traitAr": "متوازنة القوام والتهوية، مثالية للبقوليات والقمح والخضر."
+    },
+    {
+      "value": 6,
+      "code": "SaClLo",
+      "nameAr": "طينية رملية خفيفة",
+      "nameEn": "Sandy Clay Loam",
+      "color": "#C9A26B",
+      "traitAr": "جيدة الصرف والتهوية الجذرية، ممتازة للطماطم والبصل والمحاصيل الحساسة للغدق."
+    },
+    {
+      "value": 9,
+      "code": "SaLo",
+      "nameAr": "رملية طميية",
+      "nameEn": "Sandy Loam",
+      "color": "#E6CE9E",
+      "traitAr": "خفيفة سريعة الصرف والدفء، تحتاج ريات متقاربة ومادة عضوية."
+    }
+  ],
+  "states": {
+    "gedaref": {
+      "dominantValue": 1,
+      "dominantCode": "Cl",
+      "dominantNameAr": "طينية ثقيلة (بادوبة)",
+      "dominantNameEn": "Clay",
+      "dominantColor": "#5C3D2E",
+      "traitAr": "احتفاظ عالٍ بالرطوبة، بطيئة النفاذية، تتشقق جفافاً وتحتاج تصريفاً سطحياً عند غزارة المياه.",
+      "summaryAr": "86% طينية ثقيلة (بادوبة)، 11% طينية طميية، 2% طينية رملية خفيفة",
+      "pixelCount": 500,
+      "breakdown": [
+        {
+          "value": 1,
+          "code": "Cl",
+          "nameAr": "طينية ثقيلة (بادوبة)",
+          "nameEn": "Clay",
+          "color": "#5C3D2E",
+          "percent": 86
+        },
+        {
+          "value": 4,
+          "code": "ClLo",
+          "nameAr": "طينية طميية",
+          "nameEn": "Clay Loam",
+          "color": "#A47551",
+          "percent": 11
+        },
+        {
+          "value": 6,
+          "code": "SaClLo",
+          "nameAr": "طينية رملية خفيفة",
+          "nameEn": "Sandy Clay Loam",
+          "color": "#C9A26B",
+          "percent": 2
+        },
+        {
+          "value": 9,
+          "code": "SaLo",
+          "nameAr": "رملية طميية",
+          "nameEn": "Sandy Loam",
+          "color": "#E6CE9E",
+          "percent": 1
+        }
+      ]
+    },
+    "gezira": {
+      "dominantValue": 1,
+      "dominantCode": "Cl",
+      "dominantNameAr": "طينية ثقيلة (بادوبة)",
+      "dominantNameEn": "Clay",
+      "dominantColor": "#5C3D2E",
+      "traitAr": "احتفاظ عالٍ بالرطوبة، بطيئة النفاذية، تتشقق جفافاً وتحتاج تصريفاً سطحياً عند غزارة المياه.",
+      "summaryAr": "77% طينية ثقيلة (بادوبة)، 11% طينية طميية، 11% طينية رملية خفيفة",
+      "pixelCount": 228,
+      "breakdown": [
+        {
+          "value": 1,
+          "code": "Cl",
+          "nameAr": "طينية ثقيلة (بادوبة)",
+          "nameEn": "Clay",
+          "color": "#5C3D2E",
+          "percent": 77
+        },
+        {
+          "value": 4,
+          "code": "ClLo",
+          "nameAr": "طينية طميية",
+          "nameEn": "Clay Loam",
+          "color": "#A47551",
+          "percent": 11
+        },
+        {
+          "value": 6,
+          "code": "SaClLo",
+          "nameAr": "طينية رملية خفيفة",
+          "nameEn": "Sandy Clay Loam",
+          "color": "#C9A26B",
+          "percent": 11
+        },
+        {
+          "value": 9,
+          "code": "SaLo",
+          "nameAr": "رملية طميية",
+          "nameEn": "Sandy Loam",
+          "color": "#E6CE9E",
+          "percent": 1
+        }
+      ]
+    }
+  },
+  "localities": {
+    "SD12073": {
+      "pcode": "SD12073",
+      "stateCode": "gedaref",
+      "nameAr": "البطانة",
+      "nameEn": "Al Butanah",
+      "dominantValue": 1,
+      "dominantCode": "Cl",
+      "dominantNameAr": "طينية ثقيلة (بادوبة)",
+      "dominantNameEn": "Clay",
+      "dominantColor": "#5C3D2E",
+      "traitAr": "احتفاظ عالٍ بالرطوبة، بطيئة النفاذية، تتشقق جفافاً وتحتاج تصريفاً سطحياً عند غزارة المياه.",
+      "summaryAr": "59% طينية ثقيلة (بادوبة)، 32% طينية طميية، 6% طينية رملية خفيفة",
+      "pixelCount": 165,
+      "breakdown": [
+        {
+          "value": 1,
+          "code": "Cl",
+          "nameAr": "طينية ثقيلة (بادوبة)",
+          "nameEn": "Clay",
+          "color": "#5C3D2E",
+          "percent": 59
+        },
+        {
+          "value": 4,
+          "code": "ClLo",
+          "nameAr": "طينية طميية",
+          "nameEn": "Clay Loam",
+          "color": "#A47551",
+          "percent": 32
+        },
+        {
+          "value": 6,
+          "code": "SaClLo",
+          "nameAr": "طينية رملية خفيفة",
+          "nameEn": "Sandy Clay Loam",
+          "color": "#C9A26B",
+          "percent": 6
+        },
+        {
+          "value": 9,
+          "code": "SaLo",
+          "nameAr": "رملية طميية",
+          "nameEn": "Sandy Loam",
+          "color": "#E6CE9E",
+          "percent": 3
+        }
+      ]
+    },
+    "SD12074": {
+      "pcode": "SD12074",
+      "stateCode": "gedaref",
+      "nameAr": "الفاو",
+      "nameEn": "Al Fao",
+      "dominantValue": 1,
+      "dominantCode": "Cl",
+      "dominantNameAr": "طينية ثقيلة (بادوبة)",
+      "dominantNameEn": "Clay",
+      "dominantColor": "#5C3D2E",
+      "traitAr": "احتفاظ عالٍ بالرطوبة، بطيئة النفاذية، تتشقق جفافاً وتحتاج تصريفاً سطحياً عند غزارة المياه.",
+      "summaryAr": "طينية ثقيلة (بادوبة) (100% Cl)",
+      "pixelCount": 19,
+      "breakdown": [
+        {
+          "value": 1,
+          "code": "Cl",
+          "nameAr": "طينية ثقيلة (بادوبة)",
+          "nameEn": "Clay",
+          "color": "#5C3D2E",
+          "percent": 100
+        }
+      ]
+    },
+    "SD12075": {
+      "pcode": "SD12075",
+      "stateCode": "gedaref",
+      "nameAr": "الفشقة",
+      "nameEn": "Al Fashaga",
+      "dominantValue": 1,
+      "dominantCode": "Cl",
+      "dominantNameAr": "طينية ثقيلة (بادوبة)",
+      "dominantNameEn": "Clay",
+      "dominantColor": "#5C3D2E",
+      "traitAr": "احتفاظ عالٍ بالرطوبة، بطيئة النفاذية، تتشقق جفافاً وتحتاج تصريفاً سطحياً عند غزارة المياه.",
+      "summaryAr": "طينية ثقيلة (بادوبة) (100% Cl)",
+      "pixelCount": 45,
+      "breakdown": [
+        {
+          "value": 1,
+          "code": "Cl",
+          "nameAr": "طينية ثقيلة (بادوبة)",
+          "nameEn": "Clay",
+          "color": "#5C3D2E",
+          "percent": 100
+        }
+      ]
+    },
+    "SD12078": {
+      "pcode": "SD12078",
+      "stateCode": "gedaref",
+      "nameAr": "القلابات الغربية - كساب",
+      "nameEn": "Al Galabat Al Gharbyah - Kassab",
+      "dominantValue": 1,
+      "dominantCode": "Cl",
+      "dominantNameAr": "طينية ثقيلة (بادوبة)",
+      "dominantNameEn": "Clay",
+      "dominantColor": "#5C3D2E",
+      "traitAr": "احتفاظ عالٍ بالرطوبة، بطيئة النفاذية، تتشقق جفافاً وتحتاج تصريفاً سطحياً عند غزارة المياه.",
+      "summaryAr": "طينية ثقيلة (بادوبة) (100% Cl)",
+      "pixelCount": 35,
+      "breakdown": [
+        {
+          "value": 1,
+          "code": "Cl",
+          "nameAr": "طينية ثقيلة (بادوبة)",
+          "nameEn": "Clay",
+          "color": "#5C3D2E",
+          "percent": 100
+        }
+      ]
+    },
+    "SD15034": {
+      "pcode": "SD15034",
+      "stateCode": "gezira",
+      "nameAr": "الحصاحيصا",
+      "nameEn": "Al Hasahisa",
+      "dominantValue": 1,
+      "dominantCode": "Cl",
+      "dominantNameAr": "طينية ثقيلة (بادوبة)",
+      "dominantNameEn": "Clay",
+      "dominantColor": "#5C3D2E",
+      "traitAr": "احتفاظ عالٍ بالرطوبة، بطيئة النفاذية، تتشقق جفافاً وتحتاج تصريفاً سطحياً عند غزارة المياه.",
+      "summaryAr": "63% طينية ثقيلة (بادوبة)، 20% طينية طميية، 17% طينية رملية خفيفة",
+      "pixelCount": 35,
+      "breakdown": [
+        {
+          "value": 1,
+          "code": "Cl",
+          "nameAr": "طينية ثقيلة (بادوبة)",
+          "nameEn": "Clay",
+          "color": "#5C3D2E",
+          "percent": 63
+        },
+        {
+          "value": 4,
+          "code": "ClLo",
+          "nameAr": "طينية طميية",
+          "nameEn": "Clay Loam",
+          "color": "#A47551",
+          "percent": 20
+        },
+        {
+          "value": 6,
+          "code": "SaClLo",
+          "nameAr": "طينية رملية خفيفة",
+          "nameEn": "Sandy Clay Loam",
+          "color": "#C9A26B",
+          "percent": 17
+        }
+      ]
+    },
+    "SD15035": {
+      "pcode": "SD15035",
+      "stateCode": "gezira",
+      "nameAr": "الكاملين",
+      "nameEn": "Al Kamlin",
+      "dominantValue": 1,
+      "dominantCode": "Cl",
+      "dominantNameAr": "طينية ثقيلة (بادوبة)",
+      "dominantNameEn": "Clay",
+      "dominantColor": "#5C3D2E",
+      "traitAr": "احتفاظ عالٍ بالرطوبة، بطيئة النفاذية، تتشقق جفافاً وتحتاج تصريفاً سطحياً عند غزارة المياه.",
+      "summaryAr": "50% طينية ثقيلة (بادوبة)، 29% طينية رملية خفيفة، 21% طينية طميية",
+      "pixelCount": 14,
+      "breakdown": [
+        {
+          "value": 1,
+          "code": "Cl",
+          "nameAr": "طينية ثقيلة (بادوبة)",
+          "nameEn": "Clay",
+          "color": "#5C3D2E",
+          "percent": 50
+        },
+        {
+          "value": 6,
+          "code": "SaClLo",
+          "nameAr": "طينية رملية خفيفة",
+          "nameEn": "Sandy Clay Loam",
+          "color": "#C9A26B",
+          "percent": 29
+        },
+        {
+          "value": 4,
+          "code": "ClLo",
+          "nameAr": "طينية طميية",
+          "nameEn": "Clay Loam",
+          "color": "#A47551",
+          "percent": 21
+        }
+      ]
+    },
+    "SD12082": {
+      "pcode": "SD12082",
+      "stateCode": "gedaref",
+      "nameAr": "المفازة",
+      "nameEn": "Al Mafaza",
+      "dominantValue": 1,
+      "dominantCode": "Cl",
+      "dominantNameAr": "طينية ثقيلة (بادوبة)",
+      "dominantNameEn": "Clay",
+      "dominantColor": "#5C3D2E",
+      "traitAr": "احتفاظ عالٍ بالرطوبة، بطيئة النفاذية، تتشقق جفافاً وتحتاج تصريفاً سطحياً عند غزارة المياه.",
+      "summaryAr": "طينية ثقيلة (بادوبة) (100% Cl)",
+      "pixelCount": 10,
+      "breakdown": [
+        {
+          "value": 1,
+          "code": "Cl",
+          "nameAr": "طينية ثقيلة (بادوبة)",
+          "nameEn": "Clay",
+          "color": "#5C3D2E",
+          "percent": 100
+        }
+      ]
+    },
+    "SD15036": {
+      "pcode": "SD15036",
+      "stateCode": "gezira",
+      "nameAr": "المناقل",
+      "nameEn": "Al Manaqil",
+      "dominantValue": 1,
+      "dominantCode": "Cl",
+      "dominantNameAr": "طينية ثقيلة (بادوبة)",
+      "dominantNameEn": "Clay",
+      "dominantColor": "#5C3D2E",
+      "traitAr": "احتفاظ عالٍ بالرطوبة، بطيئة النفاذية، تتشقق جفافاً وتحتاج تصريفاً سطحياً عند غزارة المياه.",
+      "summaryAr": "88% طينية ثقيلة (بادوبة)، 9% طينية رملية خفيفة، 3% طينية طميية",
+      "pixelCount": 32,
+      "breakdown": [
+        {
+          "value": 1,
+          "code": "Cl",
+          "nameAr": "طينية ثقيلة (بادوبة)",
+          "nameEn": "Clay",
+          "color": "#5C3D2E",
+          "percent": 88
+        },
+        {
+          "value": 6,
+          "code": "SaClLo",
+          "nameAr": "طينية رملية خفيفة",
+          "nameEn": "Sandy Clay Loam",
+          "color": "#C9A26B",
+          "percent": 9
+        },
+        {
+          "value": 4,
+          "code": "ClLo",
+          "nameAr": "طينية طميية",
+          "nameEn": "Clay Loam",
+          "color": "#A47551",
+          "percent": 3
+        }
+      ]
+    },
+    "SD15037": {
+      "pcode": "SD15037",
+      "stateCode": "gezira",
+      "nameAr": "القرشي",
+      "nameEn": "Al Qurashi",
+      "dominantValue": 1,
+      "dominantCode": "Cl",
+      "dominantNameAr": "طينية ثقيلة (بادوبة)",
+      "dominantNameEn": "Clay",
+      "dominantColor": "#5C3D2E",
+      "traitAr": "احتفاظ عالٍ بالرطوبة، بطيئة النفاذية، تتشقق جفافاً وتحتاج تصريفاً سطحياً عند غزارة المياه.",
+      "summaryAr": "81% طينية ثقيلة (بادوبة)، 15% طينية رملية خفيفة، 4% طينية طميية",
+      "pixelCount": 27,
+      "breakdown": [
+        {
+          "value": 1,
+          "code": "Cl",
+          "nameAr": "طينية ثقيلة (بادوبة)",
+          "nameEn": "Clay",
+          "color": "#5C3D2E",
+          "percent": 81
+        },
+        {
+          "value": 6,
+          "code": "SaClLo",
+          "nameAr": "طينية رملية خفيفة",
+          "nameEn": "Sandy Clay Loam",
+          "color": "#C9A26B",
+          "percent": 15
+        },
+        {
+          "value": 4,
+          "code": "ClLo",
+          "nameAr": "طينية طميية",
+          "nameEn": "Clay Loam",
+          "color": "#A47551",
+          "percent": 4
+        }
+      ]
+    },
+    "SD12076": {
+      "pcode": "SD12076",
+      "stateCode": "gedaref",
+      "nameAr": "القريشة",
+      "nameEn": "Al Qureisha",
+      "dominantValue": 1,
+      "dominantCode": "Cl",
+      "dominantNameAr": "طينية ثقيلة (بادوبة)",
+      "dominantNameEn": "Clay",
+      "dominantColor": "#5C3D2E",
+      "traitAr": "احتفاظ عالٍ بالرطوبة، بطيئة النفاذية، تتشقق جفافاً وتحتاج تصريفاً سطحياً عند غزارة المياه.",
+      "summaryAr": "طينية ثقيلة (بادوبة) (100% Cl)",
+      "pixelCount": 31,
+      "breakdown": [
+        {
+          "value": 1,
+          "code": "Cl",
+          "nameAr": "طينية ثقيلة (بادوبة)",
+          "nameEn": "Clay",
+          "color": "#5C3D2E",
+          "percent": 100
+        }
+      ]
+    },
+    "SD12084": {
+      "pcode": "SD12084",
+      "stateCode": "gedaref",
+      "nameAr": "الرهد",
+      "nameEn": "Ar Rahad",
+      "dominantValue": 1,
+      "dominantCode": "Cl",
+      "dominantNameAr": "طينية ثقيلة (بادوبة)",
+      "dominantNameEn": "Clay",
+      "dominantColor": "#5C3D2E",
+      "traitAr": "احتفاظ عالٍ بالرطوبة، بطيئة النفاذية، تتشقق جفافاً وتحتاج تصريفاً سطحياً عند غزارة المياه.",
+      "summaryAr": "طينية ثقيلة (بادوبة) (100% Cl)",
+      "pixelCount": 18,
+      "breakdown": [
+        {
+          "value": 1,
+          "code": "Cl",
+          "nameAr": "طينية ثقيلة (بادوبة)",
+          "nameEn": "Clay",
+          "color": "#5C3D2E",
+          "percent": 100
+        }
+      ]
+    },
+    "SD12077": {
+      "pcode": "SD12077",
+      "stateCode": "gedaref",
+      "nameAr": "باسندة",
+      "nameEn": "Basundah",
+      "dominantValue": 1,
+      "dominantCode": "Cl",
+      "dominantNameAr": "طينية ثقيلة (بادوبة)",
+      "dominantNameEn": "Clay",
+      "dominantColor": "#5C3D2E",
+      "traitAr": "احتفاظ عالٍ بالرطوبة، بطيئة النفاذية، تتشقق جفافاً وتحتاج تصريفاً سطحياً عند غزارة المياه.",
+      "summaryAr": "طينية ثقيلة (بادوبة) (100% Cl)",
+      "pixelCount": 31,
+      "breakdown": [
+        {
+          "value": 1,
+          "code": "Cl",
+          "nameAr": "طينية ثقيلة (بادوبة)",
+          "nameEn": "Clay",
+          "color": "#5C3D2E",
+          "percent": 100
+        }
+      ]
+    },
+    "SD12079": {
+      "pcode": "SD12079",
+      "stateCode": "gedaref",
+      "nameAr": "قلع النحل",
+      "nameEn": "Gala'a Al Nahal",
+      "dominantValue": 1,
+      "dominantCode": "Cl",
+      "dominantNameAr": "طينية ثقيلة (بادوبة)",
+      "dominantNameEn": "Clay",
+      "dominantColor": "#5C3D2E",
+      "traitAr": "احتفاظ عالٍ بالرطوبة، بطيئة النفاذية، تتشقق جفافاً وتحتاج تصريفاً سطحياً عند غزارة المياه.",
+      "summaryAr": "طينية ثقيلة (بادوبة) (100% Cl)",
+      "pixelCount": 32,
+      "breakdown": [
+        {
+          "value": 1,
+          "code": "Cl",
+          "nameAr": "طينية ثقيلة (بادوبة)",
+          "nameEn": "Clay",
+          "color": "#5C3D2E",
+          "percent": 100
+        }
+      ]
+    },
+    "SD12083": {
+      "pcode": "SD12083",
+      "stateCode": "gedaref",
+      "nameAr": "القلابات الشرقية",
+      "nameEn": "Galabat Ash-Shargiah",
+      "dominantValue": 1,
+      "dominantCode": "Cl",
+      "dominantNameAr": "طينية ثقيلة (بادوبة)",
+      "dominantNameEn": "Clay",
+      "dominantColor": "#5C3D2E",
+      "traitAr": "احتفاظ عالٍ بالرطوبة، بطيئة النفاذية، تتشقق جفافاً وتحتاج تصريفاً سطحياً عند غزارة المياه.",
+      "summaryAr": "97% طينية ثقيلة (بادوبة)، 3% طينية طميية",
+      "pixelCount": 34,
+      "breakdown": [
+        {
+          "value": 1,
+          "code": "Cl",
+          "nameAr": "طينية ثقيلة (بادوبة)",
+          "nameEn": "Clay",
+          "color": "#5C3D2E",
+          "percent": 97
+        },
+        {
+          "value": 4,
+          "code": "ClLo",
+          "nameAr": "طينية طميية",
+          "nameEn": "Clay Loam",
+          "color": "#A47551",
+          "percent": 3
+        }
+      ]
+    },
+    "SD15031": {
+      "pcode": "SD15031",
+      "stateCode": "gezira",
+      "nameAr": "جنوب الجزيرة",
+      "nameEn": "Janub Al Jazirah",
+      "dominantValue": 1,
+      "dominantCode": "Cl",
+      "dominantNameAr": "طينية ثقيلة (بادوبة)",
+      "dominantNameEn": "Clay",
+      "dominantColor": "#5C3D2E",
+      "traitAr": "احتفاظ عالٍ بالرطوبة، بطيئة النفاذية، تتشقق جفافاً وتحتاج تصريفاً سطحياً عند غزارة المياه.",
+      "summaryAr": "طينية ثقيلة (بادوبة) (100% Cl)",
+      "pixelCount": 28,
+      "breakdown": [
+        {
+          "value": 1,
+          "code": "Cl",
+          "nameAr": "طينية ثقيلة (بادوبة)",
+          "nameEn": "Clay",
+          "color": "#5C3D2E",
+          "percent": 100
+        }
+      ]
+    },
+    "SD12080": {
+      "pcode": "SD12080",
+      "stateCode": "gedaref",
+      "nameAr": "مدينة القضارف",
+      "nameEn": "Madeinat Al Gedaref",
+      "dominantValue": 1,
+      "dominantCode": "Cl",
+      "dominantNameAr": "طينية ثقيلة (بادوبة)",
+      "dominantNameEn": "Clay",
+      "dominantColor": "#5C3D2E",
+      "traitAr": "احتفاظ عالٍ بالرطوبة، بطيئة النفاذية، تتشقق جفافاً وتحتاج تصريفاً سطحياً عند غزارة المياه.",
+      "summaryAr": "طينية ثقيلة (بادوبة) (100% Cl)",
+      "pixelCount": 1,
+      "breakdown": [
+        {
+          "value": 1,
+          "code": "Cl",
+          "nameAr": "طينية ثقيلة (بادوبة)",
+          "nameEn": "Clay",
+          "color": "#5C3D2E",
+          "percent": 100
+        }
+      ]
+    },
+    "SD15030": {
+      "pcode": "SD15030",
+      "stateCode": "gezira",
+      "nameAr": "مدني الكبري",
+      "nameEn": "Medani Al Kubra",
+      "dominantValue": 1,
+      "dominantCode": "Cl",
+      "dominantNameAr": "طينية ثقيلة (بادوبة)",
+      "dominantNameEn": "Clay",
+      "dominantColor": "#5C3D2E",
+      "traitAr": "احتفاظ عالٍ بالرطوبة، بطيئة النفاذية، تتشقق جفافاً وتحتاج تصريفاً سطحياً عند غزارة المياه.",
+      "summaryAr": "طينية ثقيلة (بادوبة) (100% Cl)",
+      "pixelCount": 5,
+      "breakdown": [
+        {
+          "value": 1,
+          "code": "Cl",
+          "nameAr": "طينية ثقيلة (بادوبة)",
+          "nameEn": "Clay",
+          "color": "#5C3D2E",
+          "percent": 100
+        }
+      ]
+    },
+    "SD15033": {
+      "pcode": "SD15033",
+      "stateCode": "gezira",
+      "nameAr": "شرق الجزيرة",
+      "nameEn": "Sharg Al Jazirah",
+      "dominantValue": 1,
+      "dominantCode": "Cl",
+      "dominantNameAr": "طينية ثقيلة (بادوبة)",
+      "dominantNameEn": "Clay",
+      "dominantColor": "#5C3D2E",
+      "traitAr": "احتفاظ عالٍ بالرطوبة، بطيئة النفاذية، تتشقق جفافاً وتحتاج تصريفاً سطحياً عند غزارة المياه.",
+      "summaryAr": "59% طينية ثقيلة (بادوبة)، 23% طينية طميية، 14% طينية رملية خفيفة",
+      "pixelCount": 56,
+      "breakdown": [
+        {
+          "value": 1,
+          "code": "Cl",
+          "nameAr": "طينية ثقيلة (بادوبة)",
+          "nameEn": "Clay",
+          "color": "#5C3D2E",
+          "percent": 59
+        },
+        {
+          "value": 4,
+          "code": "ClLo",
+          "nameAr": "طينية طميية",
+          "nameEn": "Clay Loam",
+          "color": "#A47551",
+          "percent": 23
+        },
+        {
+          "value": 6,
+          "code": "SaClLo",
+          "nameAr": "طينية رملية خفيفة",
+          "nameEn": "Sandy Clay Loam",
+          "color": "#C9A26B",
+          "percent": 14
+        },
+        {
+          "value": 9,
+          "code": "SaLo",
+          "nameAr": "رملية طميية",
+          "nameEn": "Sandy Loam",
+          "color": "#E6CE9E",
+          "percent": 4
+        }
+      ]
+    },
+    "SD15032": {
+      "pcode": "SD15032",
+      "stateCode": "gezira",
+      "nameAr": "أم القري",
+      "nameEn": "Um Algura",
+      "dominantValue": 1,
+      "dominantCode": "Cl",
+      "dominantNameAr": "طينية ثقيلة (بادوبة)",
+      "dominantNameEn": "Clay",
+      "dominantColor": "#5C3D2E",
+      "traitAr": "احتفاظ عالٍ بالرطوبة، بطيئة النفاذية، تتشقق جفافاً وتحتاج تصريفاً سطحياً عند غزارة المياه.",
+      "summaryAr": "97% طينية ثقيلة (بادوبة)، 3% طينية طميية",
+      "pixelCount": 31,
+      "breakdown": [
+        {
+          "value": 1,
+          "code": "Cl",
+          "nameAr": "طينية ثقيلة (بادوبة)",
+          "nameEn": "Clay",
+          "color": "#5C3D2E",
+          "percent": 97
+        },
+        {
+          "value": 4,
+          "code": "ClLo",
+          "nameAr": "طينية طميية",
+          "nameEn": "Clay Loam",
+          "color": "#A47551",
+          "percent": 3
+        }
+      ]
+    },
+    "SD12081": {
+      "pcode": "SD12081",
+      "stateCode": "gedaref",
+      "nameAr": "وسط القضارف",
+      "nameEn": "Wasat Al Gedaref",
+      "dominantValue": 1,
+      "dominantCode": "Cl",
+      "dominantNameAr": "طينية ثقيلة (بادوبة)",
+      "dominantNameEn": "Clay",
+      "dominantColor": "#5C3D2E",
+      "traitAr": "احتفاظ عالٍ بالرطوبة، بطيئة النفاذية، تتشقق جفافاً وتحتاج تصريفاً سطحياً عند غزارة المياه.",
+      "summaryAr": "طينية ثقيلة (بادوبة) (100% Cl)",
+      "pixelCount": 79,
+      "breakdown": [
+        {
+          "value": 1,
+          "code": "Cl",
+          "nameAr": "طينية ثقيلة (بادوبة)",
+          "nameEn": "Clay",
+          "color": "#5C3D2E",
+          "percent": 100
+        }
+      ]
+    }
+  }
+}

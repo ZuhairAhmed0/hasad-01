@@ -1,0 +1,353 @@
+{
+  "target_project_name": "Gedaref / القضارف",
+  "verbatim_state_name_en": "Gedaref",
+  "verbatim_state_name_ar": "القضارف",
+  "adm1_pcode": "SD12",
+  "metadata_valid_on": "2020-08-31",
+  "metadata_version": "v03",
+  "agricultural_zones_present": false,
+  "agricultural_projects_present": false,
+  "independent_state_extraction_possible": true,
+  "independent_locality_extraction_possible": true,
+  "state_layer": {
+    "source_file": "sdn_admin1.geojson",
+    "geometry_type": "Polygon",
+    "area_sqkm_attr": 59542.07,
+    "area_sqkm_geodesic": 59542.21,
+    "vertex_count": 1335,
+    "bbox": [
+      33.568726,
+      12.657896,
+      36.546995,
+      15.762878
+    ],
+    "center_lat": 14.21029664,
+    "center_lon": 35.02673717
+  },
+  "localities_layer": {
+    "source_file": "sdn_admin2.geojson",
+    "locality_count": 12,
+    "total_vertices": 2222,
+    "sum_area_sqkm_attr": 59542.07,
+    "topology_gap_vs_state_sqkm": 0.0,
+    "topology_overshoot_vs_state_sqkm": 0.0,
+    "localities": [
+      {
+        "adm2_pcode": "SD12073",
+        "adm2_name_en_verbatim": "Al Butanah",
+        "adm2_name_ar_verbatim": "البطانة",
+        "area_sqkm_attr": 19610.01,
+        "area_sqkm_geodesic": 19610.01,
+        "vertex_count": 190,
+        "bbox": [
+          33.568726,
+          14.24482,
+          35.728346,
+          15.762878
+        ],
+        "center_lat": 15.00933834,
+        "center_lon": 34.81585514
+      },
+      {
+        "adm2_pcode": "SD12074",
+        "adm2_name_en_verbatim": "Al Fao",
+        "adm2_name_ar_verbatim": "الفاو",
+        "area_sqkm_attr": 2146.32,
+        "area_sqkm_geodesic": 2146.38,
+        "vertex_count": 106,
+        "bbox": [
+          33.930725,
+          13.766507,
+          34.4136,
+          14.350708
+        ],
+        "center_lat": 14.06431174,
+        "center_lon": 34.16932934
+      },
+      {
+        "adm2_pcode": "SD12075",
+        "adm2_name_en_verbatim": "Al Fashaga",
+        "adm2_name_ar_verbatim": "الفشقة",
+        "area_sqkm_attr": 5193.69,
+        "area_sqkm_geodesic": 5193.68,
+        "vertex_count": 768,
+        "bbox": [
+          35.539105,
+          13.819852,
+          36.546995,
+          14.874329
+        ],
+        "center_lat": 14.34778253,
+        "center_lon": 35.73636915
+      },
+      {
+        "adm2_pcode": "SD12076",
+        "adm2_name_en_verbatim": "Al Qureisha",
+        "adm2_name_ar_verbatim": "القريشة",
+        "area_sqkm_attr": 3543.63,
+        "area_sqkm_geodesic": 3543.49,
+        "vertex_count": 163,
+        "bbox": [
+          35.5691,
+          13.322955,
+          36.491817,
+          14.00762
+        ],
+        "center_lat": 13.67477492,
+        "center_lon": 36.11640205
+      },
+      {
+        "adm2_pcode": "SD12077",
+        "adm2_name_en_verbatim": "Basundah",
+        "adm2_name_ar_verbatim": "باسندة",
+        "area_sqkm_attr": 3734.07,
+        "area_sqkm_geodesic": 3734.1,
+        "vertex_count": 182,
+        "bbox": [
+          35.456082,
+          12.657896,
+          36.189313,
+          13.197266
+        ],
+        "center_lat": 12.92299022,
+        "center_lon": 35.82558416
+      },
+      {
+        "adm2_pcode": "SD12078",
+        "adm2_name_en_verbatim": "Al Galabat Al Gharbyah - Kassab",
+        "adm2_name_ar_verbatim": "القلابات الغربية - كساب",
+        "area_sqkm_attr": 4138.55,
+        "area_sqkm_geodesic": 4138.69,
+        "vertex_count": 114,
+        "bbox": [
+          35.012586,
+          12.717515,
+          35.750577,
+          14.011815
+        ],
+        "center_lat": 13.35503024,
+        "center_lon": 35.36545129
+      },
+      {
+        "adm2_pcode": "SD12079",
+        "adm2_name_en_verbatim": "Gala'a Al Nahal",
+        "adm2_name_ar_verbatim": "قلع النحل",
+        "area_sqkm_attr": 3861.08,
+        "area_sqkm_geodesic": 3861.05,
+        "vertex_count": 70,
+        "bbox": [
+          34.683791,
+          12.910699,
+          35.468868,
+          13.80091
+        ],
+        "center_lat": 13.35012006,
+        "center_lon": 35.04765972
+      },
+      {
+        "adm2_pcode": "SD12080",
+        "adm2_name_en_verbatim": "Madeinat Al Gedaref",
+        "adm2_name_ar_verbatim": "مدينة القضارف",
+        "area_sqkm_attr": 118.59,
+        "area_sqkm_geodesic": 118.59,
+        "vertex_count": 41,
+        "bbox": [
+          35.312402,
+          13.960646,
+          35.437453,
+          14.091965
+        ],
+        "center_lat": 14.02637517,
+        "center_lon": 35.36756142
+      },
+      {
+        "adm2_pcode": "SD12081",
+        "adm2_name_en_verbatim": "Wasat Al Gedaref",
+        "adm2_name_ar_verbatim": "وسط القضارف",
+        "area_sqkm_attr": 9576.77,
+        "area_sqkm_geodesic": 9576.88,
+        "vertex_count": 105,
+        "bbox": [
+          34.338212,
+          13.677609,
+          35.641176,
+          14.640793
+        ],
+        "center_lat": 14.15164225,
+        "center_lon": 34.99463654
+      },
+      {
+        "adm2_pcode": "SD12082",
+        "adm2_name_en_verbatim": "Al Mafaza",
+        "adm2_name_ar_verbatim": "المفازة",
+        "area_sqkm_attr": 1380.98,
+        "area_sqkm_geodesic": 1380.94,
+        "vertex_count": 74,
+        "bbox": [
+          34.128298,
+          13.420899,
+          34.846011,
+          13.791864
+        ],
+        "center_lat": 13.61028977,
+        "center_lon": 34.54461689
+      },
+      {
+        "adm2_pcode": "SD12083",
+        "adm2_name_en_verbatim": "Galabat Ash-Shargiah",
+        "adm2_name_ar_verbatim": "القلابات الشرقية",
+        "area_sqkm_attr": 4108.76,
+        "area_sqkm_geodesic": 4108.76,
+        "vertex_count": 93,
+        "bbox": [
+          35.400536,
+          13.049221,
+          36.267385,
+          13.757748
+        ],
+        "center_lat": 13.40982248,
+        "center_lon": 35.78553882
+      },
+      {
+        "adm2_pcode": "SD12084",
+        "adm2_name_en_verbatim": "Ar Rahad",
+        "adm2_name_ar_verbatim": "الرهد",
+        "area_sqkm_attr": 2129.61,
+        "area_sqkm_geodesic": 2129.64,
+        "vertex_count": 316,
+        "bbox": [
+          34.409904,
+          12.788072,
+          35.223218,
+          13.598807
+        ],
+        "center_lat": 13.19351168,
+        "center_lon": 34.95179731
+      }
+    ]
+  },
+  "admin_points_layer": {
+    "source_file": "sdn_adminpoints.geojson",
+    "point_count": 13,
+    "levels": {
+      "1": 1,
+      "2": 12
+    },
+    "points": [
+      {
+        "admin_level": 1,
+        "pcode": "SD12",
+        "name_en_verbatim": "Gedaref",
+        "name_ar_verbatim": "القضارف",
+        "x_coord": 35.02673717,
+        "y_coord": 14.21029664
+      },
+      {
+        "admin_level": 2,
+        "pcode": "SD12073",
+        "name_en_verbatim": "Al Butanah",
+        "name_ar_verbatim": "البطانة",
+        "x_coord": 34.81585514,
+        "y_coord": 15.00933834
+      },
+      {
+        "admin_level": 2,
+        "pcode": "SD12074",
+        "name_en_verbatim": "Al Fao",
+        "name_ar_verbatim": "الفاو",
+        "x_coord": 34.16932934,
+        "y_coord": 14.06431174
+      },
+      {
+        "admin_level": 2,
+        "pcode": "SD12075",
+        "name_en_verbatim": "Al Fashaga",
+        "name_ar_verbatim": "الفشقة",
+        "x_coord": 35.73636915,
+        "y_coord": 14.34778253
+      },
+      {
+        "admin_level": 2,
+        "pcode": "SD12076",
+        "name_en_verbatim": "Al Qureisha",
+        "name_ar_verbatim": "القريشة",
+        "x_coord": 36.11640205,
+        "y_coord": 13.67477492
+      },
+      {
+        "admin_level": 2,
+        "pcode": "SD12077",
+        "name_en_verbatim": "Basundah",
+        "name_ar_verbatim": "باسندة",
+        "x_coord": 35.82558416,
+        "y_coord": 12.92299022
+      },
+      {
+        "admin_level": 2,
+        "pcode": "SD12078",
+        "name_en_verbatim": "Al Galabat Al Gharbyah - Kassab",
+        "name_ar_verbatim": "القلابات الغربية - كساب",
+        "x_coord": 35.36545129,
+        "y_coord": 13.35503024
+      },
+      {
+        "admin_level": 2,
+        "pcode": "SD12079",
+        "name_en_verbatim": "Gala'a Al Nahal",
+        "name_ar_verbatim": "قلع النحل",
+        "x_coord": 35.04765972,
+        "y_coord": 13.35012006
+      },
+      {
+        "admin_level": 2,
+        "pcode": "SD12080",
+        "name_en_verbatim": "Madeinat Al Gedaref",
+        "name_ar_verbatim": "مدينة القضارف",
+        "x_coord": 35.36756142,
+        "y_coord": 14.02637517
+      },
+      {
+        "admin_level": 2,
+        "pcode": "SD12081",
+        "name_en_verbatim": "Wasat Al Gedaref",
+        "name_ar_verbatim": "وسط القضارف",
+        "x_coord": 34.99463654,
+        "y_coord": 14.15164225
+      },
+      {
+        "admin_level": 2,
+        "pcode": "SD12082",
+        "name_en_verbatim": "Al Mafaza",
+        "name_ar_verbatim": "المفازة",
+        "x_coord": 34.54461689,
+        "y_coord": 13.61028977
+      },
+      {
+        "admin_level": 2,
+        "pcode": "SD12083",
+        "name_en_verbatim": "Galabat Ash-Shargiah",
+        "name_ar_verbatim": "القلابات الشرقية",
+        "x_coord": 35.78553882,
+        "y_coord": 13.40982248
+      },
+      {
+        "admin_level": 2,
+        "pcode": "SD12084",
+        "name_en_verbatim": "Ar Rahad",
+        "name_ar_verbatim": "الرهد",
+        "x_coord": 34.95179731,
+        "y_coord": 13.19351168
+      }
+    ]
+  },
+  "admin_lines_layer": {
+    "source_file": "sdn_adminlines.geojson",
+    "intersecting_line_count": 51,
+    "adm_level_counts": {
+      "0": 6,
+      "1": 18,
+      "2": 27
+    },
+    "note": "Line features have null name, left_pcod, and right_pcod attributes; linkage is spatial only."
+  }
+}

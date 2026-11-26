@@ -1,0 +1,256 @@
+{
+  "target_project_name": "Gezira / الجزيرة (verbatim in dataset: Aj Jazirah)",
+  "verbatim_state_name_en": "Aj Jazirah",
+  "verbatim_state_name_ar": "الجزيرة",
+  "adm1_pcode": "SD15",
+  "metadata_valid_on": "2020-08-31",
+  "metadata_version": "v03",
+  "agricultural_zones_present": false,
+  "agricultural_projects_present": false,
+  "independent_state_extraction_possible": true,
+  "independent_locality_extraction_possible": true,
+  "state_layer": {
+    "source_file": "sdn_admin1.geojson",
+    "geometry_type": "Polygon",
+    "area_sqkm_attr": 27154.46,
+    "area_sqkm_geodesic": 27154.44,
+    "vertex_count": 554,
+    "bbox": [
+      32.349487,
+      13.554871,
+      34.285522,
+      15.467896
+    ],
+    "center_lat": 14.5116272,
+    "center_lon": 33.28351684
+  },
+  "localities_layer": {
+    "source_file": "sdn_admin2.geojson",
+    "locality_count": 8,
+    "total_vertices": 1587,
+    "sum_area_sqkm_attr": 27154.46,
+    "topology_gap_vs_state_sqkm": 0.0,
+    "topology_overshoot_vs_state_sqkm": 0.0,
+    "localities": [
+      {
+        "adm2_pcode": "SD15030",
+        "adm2_name_en_verbatim": "Medani Al Kubra",
+        "adm2_name_ar_verbatim": "مدني الكبري",
+        "area_sqkm_attr": 587.15,
+        "area_sqkm_geodesic": 587.15,
+        "vertex_count": 146,
+        "bbox": [
+          33.423839,
+          14.075716,
+          33.780523,
+          14.584584
+        ],
+        "center_lat": 14.32974208,
+        "center_lon": 33.63048568
+      },
+      {
+        "adm2_pcode": "SD15031",
+        "adm2_name_en_verbatim": "Janub Al Jazirah",
+        "adm2_name_ar_verbatim": "جنوب الجزيرة",
+        "area_sqkm_attr": 3251.49,
+        "area_sqkm_geodesic": 3251.48,
+        "vertex_count": 319,
+        "bbox": [
+          33.056689,
+          13.581116,
+          33.690101,
+          14.607076
+        ],
+        "center_lat": 14.09195335,
+        "center_lon": 33.46363502
+      },
+      {
+        "adm2_pcode": "SD15032",
+        "adm2_name_en_verbatim": "Um Algura",
+        "adm2_name_ar_verbatim": "أم القري",
+        "area_sqkm_attr": 3931.02,
+        "area_sqkm_geodesic": 3931.02,
+        "vertex_count": 157,
+        "bbox": [
+          33.477226,
+          13.997314,
+          34.285522,
+          14.919495
+        ],
+        "center_lat": 14.45818768,
+        "center_lon": 33.86581441
+      },
+      {
+        "adm2_pcode": "SD15033",
+        "adm2_name_en_verbatim": "Sharg Al Jazirah",
+        "adm2_name_ar_verbatim": "شرق الجزيرة",
+        "area_sqkm_attr": 6519.23,
+        "area_sqkm_geodesic": 6519.21,
+        "vertex_count": 151,
+        "bbox": [
+          33.021817,
+          14.555044,
+          34.1745,
+          15.467896
+        ],
+        "center_lat": 15.01554949,
+        "center_lon": 33.66792461
+      },
+      {
+        "adm2_pcode": "SD15034",
+        "adm2_name_en_verbatim": "Al Hasahisa",
+        "adm2_name_ar_verbatim": "الحصاحيصا",
+        "area_sqkm_attr": 4163.04,
+        "area_sqkm_geodesic": 4163.04,
+        "vertex_count": 226,
+        "bbox": [
+          32.468894,
+          14.42667,
+          33.43747,
+          15.19751
+        ],
+        "center_lat": 14.81227066,
+        "center_lon": 32.92226997
+      },
+      {
+        "adm2_pcode": "SD15035",
+        "adm2_name_en_verbatim": "Al Kamlin",
+        "adm2_name_ar_verbatim": "الكاملين",
+        "area_sqkm_attr": 1825.96,
+        "area_sqkm_geodesic": 1825.96,
+        "vertex_count": 132,
+        "bbox": [
+          32.630171,
+          14.871125,
+          33.245187,
+          15.413879
+        ],
+        "center_lat": 15.1443032,
+        "center_lon": 32.90660326
+      },
+      {
+        "adm2_pcode": "SD15036",
+        "adm2_name_en_verbatim": "Al Manaqil",
+        "adm2_name_ar_verbatim": "المناقل",
+        "area_sqkm_attr": 3740.3,
+        "area_sqkm_geodesic": 3740.31,
+        "vertex_count": 278,
+        "bbox": [
+          32.66748,
+          13.554871,
+          33.283625,
+          14.800035
+        ],
+        "center_lat": 14.18056913,
+        "center_lon": 33.050891
+      },
+      {
+        "adm2_pcode": "SD15037",
+        "adm2_name_en_verbatim": "Al Qurashi",
+        "adm2_name_ar_verbatim": "القرشي",
+        "area_sqkm_attr": 3136.28,
+        "area_sqkm_geodesic": 3136.28,
+        "vertex_count": 178,
+        "bbox": [
+          32.349487,
+          13.900879,
+          32.902851,
+          14.681519
+        ],
+        "center_lat": 14.29321357,
+        "center_lon": 32.64319818
+      }
+    ]
+  },
+  "admin_points_layer": {
+    "source_file": "sdn_adminpoints.geojson",
+    "point_count": 9,
+    "levels": {
+      "1": 1,
+      "2": 8
+    },
+    "points": [
+      {
+        "admin_level": 1,
+        "pcode": "SD15",
+        "name_en_verbatim": "Aj Jazirah",
+        "name_ar_verbatim": "الجزيرة",
+        "x_coord": 33.28351684,
+        "y_coord": 14.5116272
+      },
+      {
+        "admin_level": 2,
+        "pcode": "SD15030",
+        "name_en_verbatim": "Medani Al Kubra",
+        "name_ar_verbatim": "مدني الكبري",
+        "x_coord": 33.63048568,
+        "y_coord": 14.32974208
+      },
+      {
+        "admin_level": 2,
+        "pcode": "SD15031",
+        "name_en_verbatim": "Janub Al Jazirah",
+        "name_ar_verbatim": "جنوب الجزيرة",
+        "x_coord": 33.46363502,
+        "y_coord": 14.09195335
+      },
+      {
+        "admin_level": 2,
+        "pcode": "SD15032",
+        "name_en_verbatim": "Um Algura",
+        "name_ar_verbatim": "أم القري",
+        "x_coord": 33.86581441,
+        "y_coord": 14.45818768
+      },
+      {
+        "admin_level": 2,
+        "pcode": "SD15033",
+        "name_en_verbatim": "Sharg Al Jazirah",
+        "name_ar_verbatim": "شرق الجزيرة",
+        "x_coord": 33.66792461,
+        "y_coord": 15.01554949
+      },
+      {
+        "admin_level": 2,
+        "pcode": "SD15034",
+        "name_en_verbatim": "Al Hasahisa",
+        "name_ar_verbatim": "الحصاحيصا",
+        "x_coord": 32.92226997,
+        "y_coord": 14.81227066
+      },
+      {
+        "admin_level": 2,
+        "pcode": "SD15035",
+        "name_en_verbatim": "Al Kamlin",
+        "name_ar_verbatim": "الكاملين",
+        "x_coord": 32.90660326,
+        "y_coord": 15.1443032
+      },
+      {
+        "admin_level": 2,
+        "pcode": "SD15036",
+        "name_en_verbatim": "Al Manaqil",
+        "name_ar_verbatim": "المناقل",
+        "x_coord": 33.050891,
+        "y_coord": 14.18056913
+      },
+      {
+        "admin_level": 2,
+        "pcode": "SD15037",
+        "name_en_verbatim": "Al Qurashi",
+        "name_ar_verbatim": "القرشي",
+        "x_coord": 32.64319818,
+        "y_coord": 14.29321357
+      }
+    ]
+  },
+  "admin_lines_layer": {
+    "source_file": "sdn_adminlines.geojson",
+    "intersecting_line_count": 37,
+    "adm_level_counts": {
+      "1": 20,
+      "2": 17
+    },
+    "note": "Line features have null name, left_pcod, and right_pcod attributes; linkage is spatial only."
+  }
+}
