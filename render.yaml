@@ -27,8 +27,6 @@ services:
   - type: web
     name: hasad-frontend
     runtime: static
-    plan: free
-    region: frankfurt
     rootDir: hasad-frontend
     buildCommand: npm install && npm run build
     staticPublishPath: ./dist
