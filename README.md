@@ -125,7 +125,7 @@ flowchart LR
 - **Name**: `hasad-backend`
 - **Root Directory**: `hasad-backend`
 - **Runtime**: `Node`
-- **Build Command**: `npm install && npm run build`
+- **Build Command**: `npm install --include=dev && npm run build`
 - **Start Command**: `npm run start:migrate`
 - **Health Check Path**: `/health`
 - **Environment Variables**:
@@ -137,7 +137,7 @@ flowchart LR
 #### 2. إعداد الواجهة الأمامية (Frontend Static Site):
 - **Name**: `hasad-frontend`
 - **Root Directory**: `hasad-frontend`
-- **Build Command**: `npm install && npm run build`
+- **Build Command**: `npm install --include=dev && npm run build`
 - **Publish Directory**: `dist`
 - **Redirects / Rewrites**:
   - Type: `Rewrite`
