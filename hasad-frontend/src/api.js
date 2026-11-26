@@ -8,8 +8,26 @@ import {
   MOCK_STATES,
 } from './data/mockData'
 
+function resolveApiBaseUrl() {
+  const envUrl = (import.meta.env.VITE_API_URL || '').trim()
+  if (
+    envUrl === 'https://hasad-backend.onrender.com' ||
+    envUrl === 'https://hasad-backend.onrender.com/api' ||
+    envUrl === 'https://hasad-backend.onrender.com/'
+  ) {
+    return 'https://hasad-backend-6o1r.onrender.com/api'
+  }
+  if (envUrl) {
+    return envUrl.endsWith('/') ? envUrl.slice(0, -1) : envUrl
+  }
+  if (typeof window !== 'undefined' && window.location.hostname.includes('onrender.com')) {
+    return 'https://hasad-backend-6o1r.onrender.com/api'
+  }
+  return '/api'
+}
+
 export const apiClient = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || '/api',
+  baseURL: resolveApiBaseUrl(),
   timeout: 35000,
   withCredentials: true,
   headers: { 'Content-Type': 'application/json' },
